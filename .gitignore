@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.zip
+*.ipynb_checkpoints/
+data/raw/
+data/reports/*.png
